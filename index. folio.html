@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benjamin Ongeri Mosoti</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Tells the CSS that JavaScript is running (so the mobile menu can be hidden safely) -->
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Benjamin<span>.</span></a>
+
+            <!-- Hamburger button (shown on tablets and phones) -->
+            <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <!-- JavaScript replaces this with Good morning / afternoon / evening -->
+                <p class="greeting" id="timeGreeting">GREETINGS 😊😊!</p>
+
+                <h1><span class="greeting-word" id="greetingWord">Hola</span>, I am
+                    <span>Benjamin</span></h1>
+
+                <h2>IT Student | Programmer | Web Developer</h2>
+
+                <p>
+                    I Love Tech, networking, programming and building
+                    websites. I am also passionate about scouting, rugby,
+                    music and helping others develop their skills.
+                </p>
+
+                <p class="greeting-note" id="greetingNote">Hola means hello in Spanish</p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Explore My Work</a>
+                    <button type="button" class="btn btn-outline" id="greetingBtn">Change greeting</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who Am I?</h3>
+
+                    <p>
+                        I am an IT student interested in using technology
+                        to solve problems and create useful digital solutions.
+                        I enjoy learning new programming concepts, developing
+                        websites and understanding computer networks.
+                    </p>
+
+                    <p>
+                        Outside technology, I participate in scouting,
+                        play rugby and have experience in music training.
+                        My leadership journey includes reaching national
+                        scouting competitions.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <h2 class="section-title">My Skills & Interests</h2>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Programming</h3>
+                    <p>Learning to write code and develop useful applications.</p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>Building websites using HTML, CSS and programming tools.</p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="card-icon">🖧</div>
+                    <h3>Networking</h3>
+                    <p>Learning computer networks, connectivity and troubleshooting.</p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="card-icon">⚜️</div>
+                    <h3>Scouting & Leadership</h3>
+                    <p>Developing teamwork, discipline and leadership skills.</p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="card-icon">🏉</div>
+                    <h3>Rugby</h3>
+                    <p>Building teamwork, commitment and sportsmanship.</p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="card-icon">🎵</div>
+                    <h3>Music Training</h3>
+                    <p>Sharing musical knowledge and helping others learn music.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title">My Projects</h2>
+
+            <p class="project-count" id="projectCount"></p>
+
+            <!--
+                JavaScript builds the project cards from the list in script.js.
+                The three cards below are only shown if JavaScript is turned off.
+            -->
+            <div class="projects-grid" id="projectsGrid">
+
+                <article class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A personal website built with HTML and CSS
+                        to showcase my skills, interests and projects.
+                    </p>
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>Student Management System</h3>
+                    <p>
+                        A learning project focused on organizing
+                        student information using programming.
+                    </p>
+                    <span class="tag">Python</span>
+                    <span class="tag">OOP</span>
+                </article>
+
+                <article class="project-card">
+                    <h3>Database Project</h3>
+                    <p>
+                        A project exploring how databases store,
+                        organize and retrieve information.
+                    </p>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">Database</span>
+                </article>
+
+            </div>
+
+            <div class="projects-actions">
+                <button type="button" class="btn" id="projectsBtn" aria-expanded="false">Show more projects</button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title">Get In Touch</h2>
+
+            <p>
+                Interested in tech, AI, collaboration or sharing ideas?
+                Call me on 0713701446 or send a message below.
+            </p>
+
+            <!-- Contact form: checked by JavaScript before it is accepted -->
+            <form class="contact-form" id="contactForm" novalidate>
+                <h3>Send me a message</h3>
+
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Jane Wanjiku" autocomplete="name">
+                <p class="error-text" id="nameError"></p>
+
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" placeholder="e.g. jane@example.com" autocomplete="email">
+                <p class="error-text" id="emailError"></p>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" maxlength="500"
+                          placeholder="Write your message here..."></textarea>
+                <p class="char-count" id="charCount">0 / 500</p>
+                <p class="error-text" id="messageError"></p>
+
+                <button type="submit" class="btn">Send message</button>
+
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="contact-or">Prefer email?</p>
+
+            <a href="mailto:benjamosoti@gmail.com" class="btn">
+                Email Me
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> Benjamin Ongeri Mosoti. All rights reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <!-- External JavaScript file -->
+    <script src="script.js" defer></script>
+
+</body>
+</html>
