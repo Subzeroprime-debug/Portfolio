@@ -102,8 +102,7 @@ const greetings = [
   { word: "Hello",   note: "Hello is how we say hi in English" },
   { word: "Bonjour", note: "Bonjour means hello in French" },
   { word: "Ciao",    note: "Ciao means hello in Italian" }
-  { word: "Konnichiwa", note: "Konnichiwa means hello in Japanese" },
-  { word: "guten tag", note: "guten tag means hello in German" }
+ 
 ];
 
 let greetingIndex = 0;
